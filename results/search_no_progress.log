@@ -1,0 +1,9 @@
+error: decreases not satisfied at end of loop
+  --> <production-workspace>/code/negative/search_no_progress.rs:16:5
+   |
+16 |     while i < v.len()
+   |     ^^^^^^^^^^^^^^^^^
+
+verification results:: 2 verified, 1 errors
+error: aborting due to 1 previous error
+

@@ -1,0 +1,9 @@
+error: assertion failed
+ --> <production-workspace>/code/negative/reserve_missing_bound.rs:8:12
+  |
+8 |     assert(used as int + amount as int <= limit as int);
+  |            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ assertion failed
+
+verification results:: 1 verified, 1 errors
+error: aborting due to 1 previous error
+

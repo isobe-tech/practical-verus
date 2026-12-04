@@ -1,0 +1,17 @@
+error: postcondition not satisfied
+  --> <production-workspace>/code/negative/boundary_rejects_exact.rs:9:13
+   |
+ 9 |       ensures match r {
+   |  _____________^
+10 | |         Some(left) => amount <= available && left + amount == available,
+11 | |         None => amount > available,
+12 | |     },
+   | |_____^ failed this postcondition
+13 |   {
+14 | /     if amount < available { Some(consume(available, amount)) }
+15 | |     else { None }
+   | |_________________- at the end of the function body
+
+verification results:: 2 verified, 1 errors
+error: aborting due to 1 previous error
+

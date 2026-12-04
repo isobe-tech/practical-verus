@@ -1,0 +1,20 @@
+error: postcondition not satisfied
+  --> <production-workspace>/code/negative/range_wrong_priority.rs:9:13
+   |
+ 9 |       ensures match r {
+   |  _____________^
+10 | |         RangeResult::Reversed => start > end,
+11 | |         RangeResult::Outside => start <= end && !(start <= index < end),
+12 | |         RangeResult::Found(offset) => start <= index < end
+13 | |             && offset as int == index as int - start as int,
+14 | |     },
+   | |_____^ failed this postcondition
+15 |   {
+16 | /     if start > end { RangeResult::Outside }
+17 | |     else if index < start || index >= end { RangeResult::Outside }
+18 | |     else { RangeResult::Found(index - start) }
+   | |______________________________________________- at the end of the function body
+
+verification results:: 3 verified, 1 errors
+error: aborting due to 1 previous error
+

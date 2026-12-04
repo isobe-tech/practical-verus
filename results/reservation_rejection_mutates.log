@@ -1,0 +1,15 @@
+error: postcondition not satisfied
+  --> <production-workspace>/code/negative/reservation_rejection_mutates.rs:23:13
+   |
+23 |               !ok ==> final(self).a == old(self).a,
+   |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ failed this postcondition
+...
+26 | /         if amount <= remaining {
+27 | |             self.a += amount;
+28 | |             true
+29 | |         } else { self.a = 0; false }
+   | |____________________________________- at the end of the function body
+
+verification results:: 4 verified, 1 errors
+error: aborting due to 1 previous error
+

@@ -1,0 +1,17 @@
+error: postcondition not satisfied
+  --> <production-workspace>/code/negative/search_wrong_witness.rs:6:9
+   |
+ 6 | /         match result {
+ 7 | |             Some(p) => p < v.len()
+ 8 | |                 && v[p as int] == key
+ 9 | |                 && forall|j: int| 0 <= j < p ==> v[j] != key,
+10 | |             None => forall|j: int| 0 <= j < v.len() ==> v[j] != key,
+11 | |         },
+   | |_________^ failed this postcondition
+...
+23 |               return Some(0);
+   |               -------------- at this exit
+
+verification results:: 2 verified, 1 errors
+error: aborting due to 1 previous error
+

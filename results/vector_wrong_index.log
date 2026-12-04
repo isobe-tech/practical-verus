@@ -1,0 +1,28 @@
+note: function body check: not all errors may have been reported; rerun with a higher value for --multiple-errors to find other potential errors in this function
+ --> <production-workspace>/code/negative/vector_wrong_index.rs:4:1
+  |
+4 | fn replace_at(v: &mut Vec<u64>, p: usize, x: u64) -> (previous: u64)
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error: postcondition not satisfied
+  --> <production-workspace>/code/negative/vector_wrong_index.rs:9:9
+   |
+ 9 |         final(v)@[p as int] == x,
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^ failed this postcondition
+...
+15 |     previous
+   |     -------- at the end of the function body
+
+error: postcondition not satisfied
+  --> <production-workspace>/code/negative/vector_wrong_index.rs:10:9
+   |
+10 | /         forall|j: int| 0 <= j < old(v)@.len() && j != p
+11 | |             ==> final(v)@[j] == old(v)@[j],
+   | |__________________________________________^ failed this postcondition
+...
+15 |       previous
+   |       -------- at the end of the function body
+
+verification results:: 1 verified, 1 errors
+error: aborting due to 2 previous errors
+

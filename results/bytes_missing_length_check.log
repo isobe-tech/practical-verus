@@ -1,0 +1,34 @@
+note: function body check: not all errors may have been reported; rerun with a higher value for --multiple-errors to find other potential errors in this function
+  --> <production-workspace>/code/negative/bytes_missing_length_check.rs:26:1
+   |
+26 | fn read_le_u16(bytes: &Vec<u8>, offset: usize) -> (r: Option<u16>)
+   | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error: postcondition not satisfied
+  --> <production-workspace>/code/negative/bytes_missing_length_check.rs:27:13
+   |
+27 |       ensures match r {
+   |  _____________^
+28 | |         Some(value) => offset as int + 1 < bytes.len()
+29 | |             && value as int == bytes[offset as int] as int
+30 | |                 + 256 * bytes[offset as int + 1] as int,
+31 | |         None => offset as int + 1 >= bytes.len(),
+32 | |     },
+   | |_____^ failed this postcondition
+...
+36 |       Some(decode_pair(bytes[offset], bytes[offset + 1]))
+   |       --------------------------------------------------- at the end of the function body
+
+error: precondition not satisfied
+  --> <production-workspace>/code/negative/bytes_missing_length_check.rs:36:37
+   |
+36 |     Some(decode_pair(bytes[offset], bytes[offset + 1]))
+   |                                     ^^^^^^^^^^^^^^^^^
+   |
+  --> std_specs/vec.rs:55:8
+   |
+   = note: failed precondition
+
+verification results:: 3 verified, 1 errors
+error: aborting due to 2 previous errors
+

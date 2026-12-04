@@ -1,0 +1,12 @@
+error: postcondition not satisfied
+  --> <production-workspace>/code/negative/vector_wrong_previous.rs:8:9
+   |
+ 8 |         previous == old(v)@[p as int],
+   |         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ failed this postcondition
+...
+15 |     x
+   |     - at the end of the function body
+
+verification results:: 1 verified, 1 errors
+error: aborting due to 1 previous error
+

@@ -1,0 +1,9 @@
+error: decreases not satisfied at end of loop
+  --> <production-workspace>/code/negative/binary_wrong_high.rs:20:5
+   |
+20 |     while lo < hi
+   |     ^^^^^^^^^^^^^
+
+verification results:: 1 verified, 1 errors
+error: aborting due to 1 previous error
+

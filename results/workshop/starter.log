@@ -1,0 +1,31 @@
+verification results:: 1 verified, 2 errors
+error: postcondition not satisfied
+  --> <production-workspace>/code/workshops/proof_repair/starter.rs:6:9
+   |
+ 6 | /         match result {
+ 7 | |             Some(p) => p < v.len()
+ 8 | |                 && v[p as int] == key
+ 9 | |                 && forall|j: int| 0 <= j < p ==> v[j] != key,
+10 | |             None => forall|j: int| 0 <= j < v.len() ==> v[j] != key,
+11 | |         },
+   | |_________^ failed this postcondition
+...
+24 |               return Some(i);
+   |               -------------- at this exit
+
+error: postcondition not satisfied
+  --> <production-workspace>/code/workshops/proof_repair/starter.rs:6:9
+   |
+ 6 | /         match result {
+ 7 | |             Some(p) => p < v.len()
+ 8 | |                 && v[p as int] == key
+ 9 | |                 && forall|j: int| 0 <= j < p ==> v[j] != key,
+10 | |             None => forall|j: int| 0 <= j < v.len() ==> v[j] != key,
+11 | |         },
+   | |_________^ failed this postcondition
+...
+29 |       None
+   |       ---- at the end of the function body
+
+error: aborting due to 2 previous errors
+

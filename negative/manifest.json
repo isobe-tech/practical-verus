@@ -1,0 +1,146 @@
+[
+  {
+    "file": "negative/search_wrong_witness.rs",
+    "diagnostic": "postcondition not satisfied"
+  },
+  {
+    "file": "negative/search_missing_prefix.rs",
+    "diagnostic": "postcondition not satisfied"
+  },
+  {
+    "file": "negative/search_strict_bound.rs",
+    "diagnostic": "invariant not satisfied"
+  },
+  {
+    "file": "negative/search_no_progress.rs",
+    "diagnostic": "decreases"
+  },
+  {
+    "file": "negative/arithmetic_overflow.rs",
+    "diagnostic": "(overflow|underflow)"
+  },
+  {
+    "file": "negative/maximum_membership.rs",
+    "diagnostic": "postcondition not satisfied"
+  },
+  {
+    "file": "negative/binary_wrong_high.rs",
+    "diagnostic": "(decreases|invariant not satisfied)"
+  },
+  {
+    "file": "negative/reservation_rejection_mutates.rs",
+    "diagnostic": "postcondition not satisfied"
+  },
+  {
+    "file": "negative/transfer_loses_units.rs",
+    "diagnostic": "postcondition not satisfied"
+  },
+  {
+    "file": "negative/all_zero_always_true.rs",
+    "diagnostic": "invariant not satisfied"
+  },
+  {
+    "file": "negative/window_skips_first.rs",
+    "diagnostic": "invariant not satisfied"
+  },
+  {
+    "file": "negative/prefix_missing_induction.rs",
+    "diagnostic": "postcondition not satisfied"
+  },
+  {
+    "file": "negative/lower_bound_skips_equal.rs",
+    "diagnostic": "(assertion failed|invariant not satisfied)"
+  },
+  {
+    "file": "negative/reserve_missing_bound.rs",
+    "diagnostic": "(assertion failed|overflow|underflow)"
+  },
+  {
+    "file": "negative/vacuous_client.rs",
+    "diagnostic": "precondition not satisfied"
+  },
+  {
+    "file": "negative/boundary_rejects_exact.rs",
+    "diagnostic": "postcondition not satisfied"
+  },
+  {
+    "file": "negative/bytes_wrong_weight.rs",
+    "diagnostic": "postcondition not satisfied"
+  },
+  {
+    "file": "negative/bytes_missing_length_check.rs",
+    "diagnostic": "(precondition not satisfied|overflow)"
+  },
+  {
+    "file": "negative/vector_wrong_index.rs",
+    "diagnostic": "postcondition not satisfied"
+  },
+  {
+    "file": "negative/vector_wrong_previous.rs",
+    "diagnostic": "postcondition not satisfied"
+  },
+  {
+    "file": "negative/batch_omits_rollback.rs",
+    "diagnostic": "postcondition not satisfied"
+  },
+  {
+    "file": "negative/range_includes_end.rs",
+    "diagnostic": "postcondition not satisfied"
+  },
+  {
+    "file": "negative/range_wrong_priority.rs",
+    "diagnostic": "postcondition not satisfied"
+  },
+  {
+    "file": "negative/reverse_copies_forward.rs",
+    "diagnostic": "invariant not satisfied"
+  },
+  {
+    "file": "negative/reverse_missing_prefix.rs",
+    "diagnostic": "postcondition not satisfied"
+  },
+  {
+    "file": "negative/cap_wrong_threshold.rs",
+    "diagnostic": "invariant not satisfied"
+  },
+  {
+    "file": "negative/cap_missing_suffix.rs",
+    "diagnostic": "invariant not satisfied"
+  },
+  {
+    "file": "negative/insert_drops_value.rs",
+    "diagnostic": "invariant not satisfied"
+  },
+  {
+    "file": "negative/insert_missing_capacity.rs",
+    "diagnostic": "invariant not satisfied"
+  },
+  {
+    "file": "negative/meter_rejection_resets.rs",
+    "diagnostic": "postcondition not satisfied"
+  },
+  {
+    "file": "negative/request_ignores_item.rs",
+    "diagnostic": "invariant not satisfied"
+  },
+  {
+    "file": "negative/request_rejects_exact.rs",
+    "diagnostic": "postcondition not satisfied"
+  },
+  {
+    "file": "negative/request_rejection_mutates.rs",
+    "diagnostic": "postcondition not satisfied"
+  },
+  {
+    "file": "negative/admission_skips_validation.rs",
+    "diagnostic": "precondition not satisfied"
+  },
+  {
+    "file": "negative/admission_rejects_room.rs",
+    "diagnostic": "(postcondition not satisfied|precondition not satisfied)"
+  },
+  {
+    "file": "negative/signed_negates_min.rs",
+    "diagnostic": "overflow"
+  }
+]

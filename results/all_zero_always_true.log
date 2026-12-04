@@ -1,0 +1,9 @@
+error: invariant not satisfied at end of loop body
+  --> <production-workspace>/code/negative/all_zero_always_true.rs:22:13
+   |
+22 |             forall|j: int| 0 <= j < i ==> v[j] == 0,
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+verification results:: 2 verified, 1 errors
+error: aborting due to 1 previous error
+

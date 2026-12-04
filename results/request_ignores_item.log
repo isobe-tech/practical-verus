@@ -1,0 +1,9 @@
+error: invariant not satisfied at end of loop body
+  --> <production-workspace>/code/negative/request_ignores_item.rs:32:13
+   |
+32 |             sum == total(requests@, i as nat),
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+verification results:: 5 verified, 1 errors
+error: aborting due to 1 previous error
+

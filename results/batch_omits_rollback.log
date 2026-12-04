@@ -1,0 +1,12 @@
+error: postcondition not satisfied
+  --> <production-workspace>/code/negative/batch_omits_rollback.rs:81:13
+   |
+81 |             !ok ==> final(self).a == old(self).a,
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ failed this postcondition
+...
+86 |         false
+   |         ----- at the end of the function body
+
+verification results:: 5 verified, 1 errors
+error: aborting due to 1 previous error
+

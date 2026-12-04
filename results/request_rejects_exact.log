@@ -1,0 +1,17 @@
+error: postcondition not satisfied
+  --> <production-workspace>/code/negative/request_rejects_exact.rs:20:13
+   |
+20 |       ensures match r {
+   |  _____________^
+21 | |         Some(sum) => sum == total(requests@, requests.len() as nat)
+22 | |             && sum <= allowance,
+23 | |         None => total(requests@, requests.len() as nat) > allowance,
+24 | |     },
+   | |_____^ failed this postcondition
+...
+38 |               return None;
+   |               ----------- at this exit
+
+verification results:: 5 verified, 1 errors
+error: aborting due to 1 previous error
+

@@ -1,0 +1,15 @@
+error: invariant not satisfied at end of loop body
+  --> <production-workspace>/code/negative/search_strict_bound.rs:18:13
+   |
+18 |             i < v.len(),
+   |             ^^^^^^^^^^^
+
+error: invariant not satisfied before loop
+  --> <production-workspace>/code/negative/search_strict_bound.rs:18:13
+   |
+18 |             i < v.len(),
+   |             ^^^^^^^^^^^
+
+verification results:: 1 verified, 2 errors
+error: aborting due to 2 previous errors
+

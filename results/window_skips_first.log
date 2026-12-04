@@ -1,0 +1,9 @@
+error: invariant not satisfied before loop
+  --> <production-workspace>/code/negative/window_skips_first.rs:11:13
+   |
+11 |             forall|j: int| start <= j < i ==> v[j] == 0,
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+verification results:: 2 verified, 1 errors
+error: aborting due to 1 previous error
+

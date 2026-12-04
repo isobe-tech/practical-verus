@@ -1,0 +1,9 @@
+error: assertion failed
+  --> <production-workspace>/code/negative/lower_bound_skips_equal.rs:26:57
+   |
+26 |             assert forall|j: int| 0 <= j <= mid implies v[j] < key by {
+   |                                                         ^^^^^^^^^^ assertion failed
+
+verification results:: 2 verified, 1 errors
+error: aborting due to 1 previous error
+

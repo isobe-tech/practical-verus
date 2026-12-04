@@ -1,0 +1,9 @@
+error: invariant not satisfied at end of loop body
+  --> <production-workspace>/code/negative/insert_drops_value.rs:85:13
+   |
+85 |             forall|j: int| p < j < out.len() ==> out[j] == v[j - 1],
+   |             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+verification results:: 5 verified, 1 errors
+error: aborting due to 1 previous error
+

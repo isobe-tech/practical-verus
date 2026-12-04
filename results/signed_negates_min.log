@@ -1,0 +1,9 @@
+error: possible arithmetic underflow/overflow
+ --> <production-workspace>/code/negative/signed_negates_min.rs:8:12
+  |
+8 |     else { (-x) as u64 }
+  |            ^^^^
+
+verification results:: 2 verified, 1 errors
+error: aborting due to 1 previous error
+

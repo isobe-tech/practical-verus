@@ -1,0 +1,12 @@
+error: precondition not satisfied
+  --> <production-workspace>/code/negative/vacuous_client.rs:26:13
+   |
+ 5 |     requires x < 5, x > 10,
+   |                     ------ failed precondition
+...
+26 |     let _ = impossible_domain(0);
+   |             ^^^^^^^^^^^^^^^^^^^^
+
+verification results:: 3 verified, 1 errors
+error: aborting due to 1 previous error
+

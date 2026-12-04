@@ -1,0 +1,5 @@
+.toolchain/
+results/bin/
+__pycache__/
+.DS_Store
+results/workshop/solution

@@ -1,0 +1,25 @@
+[
+  {
+    "fixture": "starter",
+    "edit_boundary_pass": true,
+    "verifies": false,
+    "sha256": "1ef9d2255b30e022d4fbafa039bb3e01939aaa703b326804b9ee5b9ee9da4eff",
+    "passed": true
+  },
+  {
+    "fixture": "solution",
+    "edit_boundary_pass": true,
+    "verifies": true,
+    "sha256": "280840e924f1301c44523d552c4cbeba21424337b92bafa5379b2bdde4f53a56",
+    "passed": true,
+    "runtime_output": "search: 5 runtime checks passed\n",
+    "runtime_exit": 0
+  },
+  {
+    "fixture": "weakened",
+    "edit_boundary_pass": false,
+    "verifies": true,
+    "sha256": "5be8a01f8fc6b8d43fa4861f8a5e607919dc950f183c0ab71771f3a1bba38ff9",
+    "passed": true
+  }
+]

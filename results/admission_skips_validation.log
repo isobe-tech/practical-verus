@@ -1,0 +1,50 @@
+note: function body check: not all errors may have been reported; rerun with a higher value for --multiple-errors to find other potential errors in this function
+   --> <production-workspace>/code/negative/admission_skips_validation.rs:121:1
+    |
+121 | fn admit_value(v: &Vec<u64>, key: u64, capacity: usize) -> (r: Admission)
+    | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error: postcondition not satisfied
+   --> <production-workspace>/code/negative/admission_skips_validation.rs:122:13
+    |
+122 |       ensures match r {
+    |  _____________^
+123 | |         Admission::Unsorted => !sorted(v@),
+124 | |         Admission::Full => sorted(v@) && v.len() >= capacity,
+125 | |         Admission::Accepted(out, p) => sorted(v@) && v.len() < capacity
+...   |
+128 | |             && (forall|j: int| 0 <= j < p ==> out[j] < key),
+129 | |     },
+    | |_____^ failed this postcondition
+...
+136 |       Admission::Accepted(out, p)
+    |       --------------------------- at the end of the function body
+
+error: postcondition not satisfied
+   --> <production-workspace>/code/negative/admission_skips_validation.rs:122:13
+    |
+122 |       ensures match r {
+    |  _____________^
+123 | |         Admission::Unsorted => !sorted(v@),
+124 | |         Admission::Full => sorted(v@) && v.len() >= capacity,
+125 | |         Admission::Accepted(out, p) => sorted(v@) && v.len() < capacity
+...   |
+128 | |             && (forall|j: int| 0 <= j < p ==> out[j] < key),
+129 | |     },
+    | |_____^ failed this postcondition
+...
+134 |       if v.len() >= capacity { return Admission::Full; }
+    |                                ---------------------- at this exit
+
+error: precondition not satisfied
+   --> <production-workspace>/code/negative/admission_skips_validation.rs:135:20
+    |
+ 61 |     requires sorted(v@), v.len() < usize::MAX,
+    |              ---------- failed precondition
+...
+135 |     let (out, p) = sorted_insert(v, key);
+    |                    ^^^^^^^^^^^^^^^^^^^^^
+
+verification results:: 9 verified, 1 errors
+error: aborting due to 3 previous errors
+

@@ -1,0 +1,9 @@
+error: invariant not satisfied before loop
+  --> <production-workspace>/code/negative/insert_missing_capacity.rs:71:33
+   |
+71 |         invariant p <= v.len(), v.len() < usize::MAX,
+   |                                 ^^^^^^^^^^^^^^^^^^^^
+
+verification results:: 5 verified, 1 errors
+error: aborting due to 1 previous error
+

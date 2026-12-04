@@ -1,0 +1,30 @@
+[
+  {
+    "synthetic_case": "normal",
+    "passed": true,
+    "runner_exit": 0,
+    "status": "complete",
+    "recorded_cases": 2
+  },
+  {
+    "synthetic_case": "unexpected_accept",
+    "passed": true,
+    "runner_exit": 1,
+    "status": "complete",
+    "recorded_cases": 2
+  },
+  {
+    "synthetic_case": "syntax_error",
+    "passed": true,
+    "runner_exit": 1,
+    "status": "complete",
+    "recorded_cases": 2
+  },
+  {
+    "synthetic_case": "version_mismatch",
+    "passed": true,
+    "runner_exit": 1,
+    "status": "aborted",
+    "recorded_cases": 0
+  }
+]

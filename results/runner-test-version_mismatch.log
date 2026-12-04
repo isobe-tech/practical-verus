@@ -1,0 +1,5 @@
+Traceback (most recent call last):
+  File "<production-workspace>/code/results/runner-fixture-9gahno7v/scripts/verify.py", line 44, in <module>
+    raise RuntimeError('Verifier version mismatch: ' + version.stdout)
+RuntimeError: Verifier version mismatch: wrong version
+

@@ -1,0 +1,6 @@
+Verus
+  Version: 0.2026.11.29.f823b28
+  Profile: release
+  Platform: macos_aarch64
+  Toolchain: 1.100.0-aarch64-apple-darwin (overridden by environment variable RUSTUP_TOOLCHAIN)
+

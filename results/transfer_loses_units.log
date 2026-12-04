@@ -1,0 +1,36 @@
+note: function body check: not all errors may have been reported; rerun with a higher value for --multiple-errors to find other potential errors in this function
+  --> <production-workspace>/code/negative/transfer_loses_units.rs:50:5
+   |
+50 |     fn transfer_a_to_b(&mut self, amount: u64) -> (ok: bool)
+   |     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+error: postcondition not satisfied
+  --> <production-workspace>/code/negative/transfer_loses_units.rs:55:13
+   |
+55 | /             final(self).a as int + final(self).b as int
+56 | |                 == old(self).a as int + old(self).b as int,
+   | |__________________________________________________________^ failed this postcondition
+...
+63 | /         if amount <= self.a {
+64 | |             self.a -= amount;
+65 | |             self.b += 0;
+66 | |             true
+67 | |         } else { false }
+   | |________________________- at the end of the function body
+
+error: postcondition not satisfied
+  --> <production-workspace>/code/negative/transfer_loses_units.rs:59:13
+   |
+59 |               ok ==> final(self).b == old(self).b + amount,
+   |               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ failed this postcondition
+...
+63 | /         if amount <= self.a {
+64 | |             self.a -= amount;
+65 | |             self.b += 0;
+66 | |             true
+67 | |         } else { false }
+   | |________________________- at the end of the function body
+
+verification results:: 4 verified, 1 errors
+error: aborting due to 2 previous errors
+

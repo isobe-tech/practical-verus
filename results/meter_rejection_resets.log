@@ -1,0 +1,14 @@
+error: postcondition not satisfied
+  --> <production-workspace>/code/negative/meter_rejection_resets.rs:28:17
+   |
+28 |                   !ok ==> final(self).usage() == old(self).usage(),
+   |                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^ failed this postcondition
+29 |           {
+30 | /             if amount <= self.limit - self.used {
+31 | |                 self.used += amount; true
+32 | |             } else { self.used = 0; false }
+   | |___________________________________________- at the end of the function body
+
+verification results:: 3 verified, 1 errors
+error: aborting due to 1 previous error
+
